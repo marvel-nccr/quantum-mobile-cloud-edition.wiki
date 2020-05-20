@@ -22,6 +22,9 @@
 
 ## Pricing
 
-   * Image pricing (for us to host it): 8.5c/GB/month (GCP)
-   * Disk pricing (for users): 4c/GB/month (GCP)
+   * Image pricing (for us to host it):
+     * magnetic: 8.5c/GB/month (GCP)
+   * Disk pricing (for users): 
+     * magnetic: 4c/GB/month (GCP), 2.5c/GB/month (AWS)
+     * SSD: 10c/GB/month (AWS)
 
