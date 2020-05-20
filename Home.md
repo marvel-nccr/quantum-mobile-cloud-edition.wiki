@@ -4,4 +4,4 @@ Welcome to the quantum-mobile workhorse wiki!
 
 ## For maintainers
 
- * [[Preparing an image on GCP]]
+ * [[Preparing a cloud image]]
