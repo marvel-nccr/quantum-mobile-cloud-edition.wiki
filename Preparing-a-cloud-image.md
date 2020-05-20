@@ -13,3 +13,5 @@ General things to consider:
    * add public key
  * provision via ansible (note: it seems the IP does not change even if you stop the VM and start it again)
  * remove SSH key added by ansible (or perhaps change ansible so that it does not do that at all)
+ * Note: GCP distinguishes between "Machine images" (private) and "Images" (can be public). You want the second option.
+  * put family "quantum-mobile"
