@@ -7,18 +7,37 @@
  * Choose at least 2 CPUs with 4GB of RAM
    * Your configuration may also be the standard configuration shown to users creating a VM using your image (to figure out?)
    * You won't need it for long, so price for CPU/RAM is of no concern
+ * Metadata:
+   * name: `quantum-mobile-20-05-0`  (GCP only allows alphanumeric characters + dashes)
+   * family: `quantum-mobile`
+   * description: 
+
+          Quantum Mobile Workhorse Server v20.05.0
+          See https://github.com/marvel-nccr/ansible-playbook-workhorse
+
+## AWS peculiarities
+
+ * Create new keypair from the GUI - note: will always be added to `ubuntu` user
+ * List image publicly: After creation, edit the properties and select "public"
 
 
-## GCP
+## GCP peculiarities
 
- * Create new SSH keypair. Edit the user@server bit at the end of the public key to user "ubuntu" (GCP detects this user and adds the SSH public key for this user in the VM)
- * Create new VM
-   * add public key
- * provision via ansible (note: it seems the IP does not change even if you stop the VM and start it again)
- * remove SSH key added by ansible (or perhaps change ansible roles so that it no longer does this...)
- * Create "Image"
-   * Note: GCP distinguishes between "Machine images" (private) and "Images" (can be public). You want the second option.
-   * put family "quantum-mobile"
+ * GCP lets you create the SSH keypair by yourself:
+   * Create new SSH keypair on your machine. 
+   * Edit the `user@server` bit at the end of the public key to user "ubuntu" (GCP detects this user and adds the SSH public key for this user in the VM)
+   * add public key to VM
+ * VM IP seems to be stable even between stop/start of VM
+ * Creating the image
+   * GCP distinguishes between "Machine images" (private) and "Images" (can be public). You want the second option.
+ * List image publicly: (not sure whether there is a way to do this via the GUI)
+   * Click on "cloud shell" logo on the top right
+   * Paste command
+
+          gcloud compute images add-iam-policy-binding quantum-mobile-20-05-0 \
+              --member='allAuthenticatedUsers' \
+              --role='roles/compute.imageUser'
+
 
 ## Pricing
 
