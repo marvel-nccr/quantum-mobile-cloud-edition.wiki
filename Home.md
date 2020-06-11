@@ -1,4 +1,4 @@
-Welcome to the quantum-mobile workhorse wiki!
+Welcome to the Quantum Mobile Cloud Edition wiki!
 
 
 
