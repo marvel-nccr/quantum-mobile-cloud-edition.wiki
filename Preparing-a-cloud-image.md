@@ -12,38 +12,5 @@
    * family: `quantum-mobile`
    * description: 
 
-          Quantum Mobile Workhorse Server v20.05.0
-          See https://github.com/marvel-nccr/ansible-playbook-workhorse
-
-## AWS peculiarities
-
- * Create new keypair from the GUI - note: will always be added to `ubuntu` user
- * List image publicly: After creation, edit the properties and select "public"
-
-
-## GCP peculiarities
-
- * GCP lets you create the SSH keypair by yourself:
-   * Create new SSH keypair on your machine. 
-   * Edit the `user@server` bit at the end of the public key to user "ubuntu" (GCP detects this user and adds the SSH public key for this user in the VM)
-   * add public key to VM
- * VM IP seems to be stable even between stop/start of VM
- * Creating the image
-   * GCP distinguishes between "Machine images" (private) and "Images" (can be public). You want the second option.
- * List image publicly: (not sure whether there is a way to do this via the GUI)
-   * Click on "cloud shell" logo on the top right
-   * Paste command
-
-          gcloud compute images add-iam-policy-binding quantum-mobile-20-05-0 \
-              --member='allAuthenticatedUsers' \
-              --role='roles/compute.imageUser'
-
-
-## Pricing
-
-   * Image pricing (for us to host it):
-     * magnetic: 8.5c/GB/month (GCP)
-   * Disk pricing (for users): 
-     * magnetic: 4c/GB/month (GCP), 2.5c/GB/month (AWS)
-     * SSD: 10c/GB/month (AWS)
-
+          Quantum Mobile Cloud Edition Server v20.05.0
+          See https://github.com/marvel-nccr/quantum-mobile-cloud-edition
