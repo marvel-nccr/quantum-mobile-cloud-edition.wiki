@@ -14,6 +14,8 @@
 ## AWS peculiarities
 
  * Create new keypair from the GUI - note: will always be added to `ubuntu` user
+ * If you intend to publish the image, follow AWS instructions to remove system SSH keys:  
+   `sudo shred -u /etc/ssh/*_key /etc/ssh/*_key.pub`
  * List image publicly: After creation, edit the properties and select "public"
 
 
