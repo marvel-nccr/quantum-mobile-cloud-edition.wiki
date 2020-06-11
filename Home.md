@@ -11,3 +11,4 @@ Welcome to the Quantum Mobile Cloud Edition wiki!
 ## For maintainers
 
  * [[Preparing a cloud image]]
+ * [[Publishing a cloud image]]
