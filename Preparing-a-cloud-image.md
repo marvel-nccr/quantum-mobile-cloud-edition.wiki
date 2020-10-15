@@ -1,3 +1,5 @@
+**WARNING** This information is deprecated and has been moved to:https://quantum-mobile.readthedocs.io/
+
 ## General guidelines
 
  * For the server to build the VM, choose e.g. 2 CPUs with 4GB of RAM
