@@ -1,3 +1,5 @@
+**WARNING** This information is deprecated and has been moved to:https://quantum-mobile.readthedocs.io/
+
 ## Prerequisites
 
  * An account on [cloud.google.com](cloud.google.com)
