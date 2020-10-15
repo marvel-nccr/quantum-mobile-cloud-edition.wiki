@@ -1,3 +1,5 @@
+**WARNING** This information is deprecated and has been moved to:https://quantum-mobile.readthedocs.io/
+
 ### Instructions
  * Open the Amazon EC2 console at https://console.aws.amazon.com/ec2/.
  * Click "Launch instance"
